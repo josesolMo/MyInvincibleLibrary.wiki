@@ -5,7 +5,7 @@
 * Dividir en secciones asignadas. (2 horas)
 * Implementación gráfica de las galerías e imágenes (formato de folder). (5 horas)
 
-### 1. Agregar metadata (35 horas)
+### Agregar metadata (35 horas)
 * Creación de base de datos NoSQL (MetadataDB). (10 horas)
 * Manejar y definir la estructura de la información en archivos JSON o XML. (8 horas)
 * Crear la comunicación con ServerLibrary, el cliente y MetadataDB. (7 horas)
