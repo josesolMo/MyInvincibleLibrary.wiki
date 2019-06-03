@@ -57,3 +57,5 @@
 Control de cambios (15 horas)
 * Implementación de la función commit. (7 horas)
 * Implementación de la función rollback. (8 horas)
+
+![](https://i.imgur.com/bJu6Z7e.png)
