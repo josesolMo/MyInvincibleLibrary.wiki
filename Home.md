@@ -23,4 +23,4 @@
  
 
                                                 Cartago, Costa Rica
-                                                   Junio 14, 2019
+                                                   Junio 17, 2019
