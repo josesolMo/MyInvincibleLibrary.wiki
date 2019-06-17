@@ -1,1 +1,5 @@
-# 
+# Cálculo de paridad por medio de XOR
+
+El sistema de almacenamiento de datos RAID 5 almacena la información por medio de striping de este en una cantidad n de discos. Siempre queda uno disponible, "perdiendo" su capacidad de almacenamiento ya que guardará un bit de paridad para efectuar la redundancia. En MyInvincibleLibrary una imagen ingresará por medio del cliente y se convertira a un string de valores continuo en hexadecimal. El mismo será enviado a través del servidor al RAIDLibrary donde será convertido a .bmp nuevamente. 
+
+Sus bytes serán leídos y separados en tres imagenes formando tres archivos diferentes, se llevará un control de en cual disco se guarda la paridad. Cada imagen será convertida a un string en binario y guardado como atributo de la clase RAIDController. Luego, se toman estos tres strings que representan las imagenes y se les aplica el XOR para obtener el bit de paridad.
