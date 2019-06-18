@@ -23,5 +23,5 @@ Al recorrer un array de arrays (Matriz), no se puede recorrer igual que una matr
 
 **Solución:** Ruben
 
-## Problema de insercion de datos
+## Problema de inserción de datos
 Cuando se insertan datos mendiante el comando de INSERT, se colocan los datos con un "/", al princio de estos.
