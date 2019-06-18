@@ -19,9 +19,5 @@ Al recorrer un array de arrays (Matriz), no se puede recorrer igual que una matr
 
 **Solución:** Se tiene que crear nuevos json_object_array por cada indice del array, y ya con esto se recorre normalmente. Si el array se envia vacio, se recorre el primer elemento y se definieron diferentes parametros el cual contenia dicho elemento. Con ello se retornaban diferentes messageBox de precaucion.
 
-## Problema Ruben
-
-**Solución:** Ruben
-
 ## Problema de inserción de datos
-Cuando se insertan datos mendiante el comando de INSERT, se colocan los datos con un "/", al princio de estos.
+Cuando se insertan datos mendiante el comando de INSERT, se colocan los datos con un "/", al principioo de estos.
