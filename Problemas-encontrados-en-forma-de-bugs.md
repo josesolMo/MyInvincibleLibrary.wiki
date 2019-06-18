@@ -14,7 +14,7 @@ Ya sabiendo que los objetos deben ser instanciados con las funciones respectivas
 
 **Solución:** Resulta que la función **json_object_new_string(string s)** solo recibe cadenas de "char", para poder introducir variables de tipo "string", se deben pasar a una cadena de char propiamente con la función **.c_str()**.
 
-##Problema al recibir json_object_new_array
+##Problema al recibir json_object_new_array##
 Al recorrer un array de arrays (Matriz), no se puede recorrer igual que una matriz de c++.
 
 **Solución:** Se tiene que crear nuevos json_object_array por cada indice del array, y ya con esto se recorre normalmente. Si el array se envia vacio, se recorre el primer elemento y se definieron diferentes parametros el cual contenia dicho elemento. Con ello se retornaban diferentes messageBox de precaucion.
